@@ -1,0 +1,6 @@
+#bg-blue {
+  background-color: blue;
+  width: 25%;
+  display: flex;
+  justify-content: center !important;
+}

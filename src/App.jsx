@@ -1,3 +1,4 @@
+import Bootstrap from "./components/Bootstrap";
 import Button from "./components/Button";
 import Greetings from "./components/Greetings";
 
@@ -7,10 +8,7 @@ function App() {
 
   return (
     <>
-      <Greetings value={number} name="Roshan" sirname="Tambe" />
-      <hr />
-      <h2> Main Button component</h2>
-      <Button collegeData={college} />
+      <Bootstrap></Bootstrap>
     </>
   );
 }
