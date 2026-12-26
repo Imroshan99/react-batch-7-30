@@ -1,11 +1,12 @@
+import { useState } from "react";
 import "./Bootstrap.css";
-
+import hero from "../assets/hero.png";
 function Bootstrap() {
   return (
     <>
       <div className="container  d-flex align-items-center justify-content-between ">
         <div>Image</div>
-        <div className="gap-3" style={{ gap: "20px" }}>
+        <div className=" d-flex gap-2">
           <button className="btn btn-outline-primary">Track Transfer</button>
           <button className="btn btn-outline-primary">Login</button>
           <button className="btn btn-outline-primary">Register</button>
@@ -13,7 +14,10 @@ function Bootstrap() {
       </div>
 
       <div className="d-flex mb-2 p-1">
-        <div className="w-25 bg-primary text-white"> col 1</div>
+        <div className="w-25 ">
+          {" "}
+          <img src={hero} width={"10px"} height={"10px"} />
+        </div>
         <div className="w-25 bg-danger text-primary"> col 1</div>
         <div className="w-25 bg-success text-warning"> col 1</div>
         <div className="w-25 bg-warning text-danger"> col 1</div>
