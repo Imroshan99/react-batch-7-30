@@ -13,6 +13,7 @@ function NameForm() {
   const submitHandler = (e) => {
     e.preventDefault(); // stop page to reload
     console.log("submit", name);
+    //DataBase with the help API    // POST API
   };
 
   const handleChange = (e) => {

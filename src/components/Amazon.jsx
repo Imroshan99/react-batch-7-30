@@ -25,7 +25,7 @@ function Amazon() {
   return (
     <>
       {/* Primary Navbar */}
-      <AmazonPrimaryNavbar />
+      <AmazonPrimaryNavbar title1={"Amazon"} title2={"Bootstrap Project"} title3={"Greeting"} />
 
       {/* Secoudry Navbar */}
       <AmazonSecoundryNavbar />
